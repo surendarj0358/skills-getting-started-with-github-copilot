@@ -4,6 +4,45 @@ document.addEventListener("DOMContentLoaded", () => {
   const signupForm = document.getElementById("signup-form");
   const messageDiv = document.getElementById("message");
 
+  const extraActivities = {
+    "Beach Volleyball": {
+      description: "Team-based volleyball on the sand, suitable for all skill levels.",
+      schedule: "Weekends 10:00 AM - 12:00 PM",
+      max_participants: 20,
+      participants: [],
+    },
+    "Rock Climbing Clinic": {
+      description: "Indoor rock climbing session focusing on technique and safety.",
+      schedule: "Tuesday 6:00 PM - 8:00 PM",
+      max_participants: 15,
+      participants: [],
+    },
+    "Watercolor Painting": {
+      description: "Guided watercolor workshop with materials provided.",
+      schedule: "Saturday 1:00 PM - 3:00 PM",
+      max_participants: 12,
+      participants: [],
+    },
+    "Pottery Wheel Workshop": {
+      description: "Hands-on pottery class to shape and glaze your creations.",
+      schedule: "Sunday 2:00 PM - 4:00 PM",
+      max_participants: 10,
+      participants: [],
+    },
+    "Chess Strategy Group": {
+      description: "Weekly chess meetings to learn openings and endgames.",
+      schedule: "Thursday 7:00 PM - 9:00 PM",
+      max_participants: 16,
+      participants: [],
+    },
+    "Creative Writing Circle": {
+      description: "Collaborative writing sessions with prompts and peer reviews.",
+      schedule: "Monday 6:00 PM - 8:00 PM",
+      max_participants: 14,
+      participants: [],
+    },
+  };
+
   // Function to fetch activities from API
   async function fetchActivities() {
     try {
